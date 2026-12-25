@@ -1,3 +1,4 @@
-x = input("Enter string 1")
-y = input("Enter string 2")
-print(f"{x}{y}")
+n = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(n, "x", i, "=", n * i)

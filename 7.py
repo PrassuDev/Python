@@ -1,4 +1,9 @@
-pi = 3.14
-r = float(input("Enter the radius for a circle"))
-ar=pi*r*r
-print("area of the circle is",round(ar,2))
+base = int(input("Enter the base number: "))
+exp = int(input("Enter the exponent: "))
+
+power = 1
+
+for i in range(exp):
+    power = power * base
+
+print("Power =", power)

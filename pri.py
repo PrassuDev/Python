@@ -1,4 +1,4 @@
-
+print("25331A05K2")
 def prime(n):
     if n <= 1:
         return False
